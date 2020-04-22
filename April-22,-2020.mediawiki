@@ -4,4 +4,4 @@
   2. The K-means++ selection.
   3. The diffusion map model
 * Currently we know that the cell extraction step can be done on parallel machine. **However** this has yet to be done using the new version of `jupyter-aws` Doing so is the first priority.
-* **New:** Some of the permuting can be done on each section separately. I.e. creating a randomly permuted file for each padding size and for each section.  These files can be then combined across section - until 10GB have been collected. Note that if the number of cells for a given padding size is $n_1,n_2,\ldots,n_m$
+* **New:** Some of the permuting can be done on each section separately. I.e. creating a randomly permuted file for each padding size and for each section.  These files can be then combined across section - until 10GB have been collected. Note that if the number of cells for a given padding size is $n_1,n_2,...,n_m$,    
